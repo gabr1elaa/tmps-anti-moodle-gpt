@@ -1,6 +1,6 @@
 # Anti-Moodle GPT
 
-A web project built with HTML and hosted using GitHub Pages.
+A web project built with HTML and hosted using GitHub Pages. Simulates quizzes for university for easier learning
 
 ## Live Demo
 
